@@ -3,7 +3,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
- return "Hello from DevOps!"
+ return "Hello from DevOps! Docker CI tested successfully."
 
 @app.route("/health")
 def health():
