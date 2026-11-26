@@ -194,14 +194,6 @@ docker run -p 5000:8080 myapp
 docker run -p 5000:5000 myapp
 ```
 
-### Additional Application Issue
-
-The Flask application must listen on `0.0.0.0` rather than only `127.0.0.1`, so it can receive requests through the Docker container's published port.
-
-The supplied Python code also required proper indentation inside the function bodies.
-
----
-
 ## Bonus Tasks Implemented
 
 The following optional improvements were also implemented:
